@@ -1,0 +1,6 @@
+{
+  "name": "NexusGuard: AI-Powered Network Intrusion Detection and Response System (NIDRS)",
+  "description": "An enterprise-grade Real-time Network Intrusion Detection System & Security Operations dashboard supporting signature detection, threat matching, incident reports, and AI triages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
